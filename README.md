@@ -1,4 +1,4 @@
-# GPT Architecture
+# GPT2 Architecture
 From scratch, PyTorch implementation of the GPT architecture with manual mechanisms &amp; technical documentation
 
 Currently, byte-pair encoding is scaffolded before turning into a full-on tokenizer, the plan is to also
