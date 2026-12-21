@@ -46,7 +46,7 @@ class GPT():
     for word in organized_text:
         n = 0
         for letter in word:
-            if (n + 1 > len(word)):
+            if (n + 1 >= len(word)):
                 continue
             chars[letter].append(word[n+1])
             n += 1
